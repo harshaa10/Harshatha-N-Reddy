@@ -18,8 +18,11 @@
           <i class="fab fa-linkedin"></i>
         </a>
 
-        {% include nav-items.html paths = page_paths %}
+        {%- unless page.layout == "home" -%}
+          {% include nav-items.html paths = page_paths %}
+        {%- endunless -%}
       </nav>
     {%- endunless %}
   </div>
 </header>
+
