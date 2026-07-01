@@ -18,7 +18,7 @@
 
   <div class="project-card">
     <div class="project-title"> Writing</div>
-    <div class="project-duration">Feb – Jul 2024</div>
+    <div class="project-duration">Ongoing</div>
     <div class="project-description">
       I love writing, although I can't say that I am good at it. 
       For years, these snippets I wrote were only on paper. 
