@@ -1,0 +1,6 @@
+title: Harshatha N Reddy
+description: 
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

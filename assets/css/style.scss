@@ -1,0 +1,66 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@import
+  "minima/skins/{{ site.minima.skin | default: 'classic' }}",
+  "minima/initialize";
+
+/* ---------------- MY CUSTOM HOME PAGE STYLES ---------------- */
+
+.profile-container {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  width: 90%;
+  margin: 40px auto;
+}
+
+/* Photo */
+.profile-photo {
+  width: 260px;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Right side section */
+.profile-content {
+  max-width: 650px;
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+/* Links */
+.nav-links {
+  margin-top: 25px;
+}
+
+.nav-links a {
+  margin-right: 25px;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* 📱 Mobile friendly */
+@media(max-width: 850px){
+  .profile-container{
+    flex-direction: column;
+    text-align: center;
+  }
+
+ /* Font + Paragraph Styling */
+.profile-content {
+  max-width: 750px;   /* slightly wider text block */
+  font-size: 19px;
+  line-height: 1.7;
+  font-family: "Times New Roman", Times, serif;
+  text-align: justify;
+}
+
+}
