@@ -3,24 +3,27 @@
   <h1>Personal</h1>
 
   <div class="project-card">
-    <div class="project-title">Non-coding Variant Interpretation</div>
+    <div class="project-title">Reading/Binging</div>
     <div class="project-duration">Ongoing</div>
     <div class="project-description">
-      I am currently developing an aggregator tool for non-coding variant interpretation.
-      It integrates multiple scoring algorithms (many optimized for hg38) and accounts for
-      tissue-specific gene expression. The system combines these predictive metrics to
-      estimate variant deleteriousness with improved biological context.
+      I have recently discovered that I can also be a reader, and
+      I am in the process of becoming an avid reader.
+      I love reading mythological, historical, and fantasy fiction.
+      As per binge-watching, 
+      I love watching political thrillers, and my favourite one is The Diplomat.
+      I believe that for the 2026 we are in, 
+      this genre can give us a very vague idea of the extremities that we can expect and be 0.005% prepared.
     </div>
   </div>
 
   <div class="project-card">
-    <div class="project-title"> DNA Methylation Analysis of Prostate Cancer</div>
+    <div class="project-title"> Writing</div>
     <div class="project-duration">Feb – Jul 2024</div>
     <div class="project-description">
-      Publicly available GEO methylation array datasets from prostate cancer patients were
-      analyzed to identify differentially methylated regions (DMRs). I identified five genes
-      showing consistent methylation differences, validated using TCGA pan-cancer data.
-      These DMRs may represent potential prostate-specific biomarkers.
+      I love writing, although I can't say that I am good at it. 
+      For years, these snippets I wrote were only on paper. 
+      Now I have started blogging them and intend to continue the hobby.
+      My blog: https://theepochejournal.blogspot.com/
     </div>
   </div>
 
